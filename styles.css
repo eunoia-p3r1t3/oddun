@@ -9,7 +9,7 @@ img{
     border-radius: 20px;
 }
 body{
-    min-width: 450px;
+    min-width: 470px;
     max-width: 1200px;
     margin: auto;
     background-color: #D2C3A7;
@@ -25,7 +25,7 @@ header h1{
 }
 nav {
     position: absolute;
-    top: 50px;
+    top: 40px;
     right: 10px;
     width: 150px;
     text-align: right;
@@ -34,34 +34,48 @@ nav {
 nav ul {
     position: absolute;
     list-style-type: none;
+    max-width: 100px;
+    left:30px;
+    place-items: center;
     margin: 0;
     padding: 0;
 }
 
 .hidden {
-    right: 5000px;
+    left: -5000px;
 }
 
 .showing {
     right: -10px;
 }
-
-nav ul li a {
+.yellink{
     text-decoration: none;
     display: block;
-    background-color: white;
-    border-bottom: 2px solid black;
+    background-color: #E6C873;
+    border: 4px solid  #EBE5C0;
+    border-radius: 40px;
     padding: 10px 15px;
-    color: black;
+    color: #442D1C;
     font-weight: bold;
 }
+.grelink{
+    text-decoration: none;
+    display: block;
+    background-color: #92A15B;
+    border: 4px solid  #EBE5C0;
+    border-radius: 40px;
+    padding: 10px 15px;
+    color: #442D1C;
+    font-weight: bold;
+}
+
 #brownsec1{
     position: relative;
 }
 #paraback{
     max-width: 80vw;
     position: absolute;
-    top:1170px;
+    top: 1100px;
     left: 100px;
 }
 #intro{
@@ -72,32 +86,14 @@ nav ul li a {
     letter-spacing: .17em;
     padding:10px;
     position: absolute;
-    top:1210px;
+    top: 1150px;
     left: 160px;
 }
 #gcircle1{
     max-width: 50vw;
     position: absolute;
-    top:1500px;
+    top: 1420px;
     left: 20px; 
-}
-#ycircle1{
-    max-width: 50vw;
-    position: absolute;
-    top:1730px;
-    left: 213px; 
-}
-#gcircle2{
-    max-width: 50vw;
-    position: absolute;
-    top:1960px;
-    left: 20px; 
-}
-#ycircle2{
-    max-width: 50vw;
-    position: absolute;
-    top:2190px;
-    left: 213px; 
 }
 #iro{
     font-size: 2em;
@@ -105,64 +101,91 @@ nav ul li a {
     text-decoration: none;
     color: black ;
     position: absolute;
-    top:1615px;
-    left: 100px;   
+    top: 1530px;
+    left: 90px;   
 }
+
+#ycircle1{
+    max-width: 50vw;
+    position: absolute;
+    top: 1640px;
+    left: 213px; 
+}
+
 #bas{
     font-size: 2em;
     font-weight: 600;
     text-decoration: none;
     color: black ;
     position: absolute;
-    top:1845px;
-    left: 277px; 
+    top: 1750px;
+    left: 267px; 
 }
+
+#gcircle2{
+    max-width: 50vw;
+    position: absolute;
+    top: 1860px;
+    left: 20px; 
+}
+
 #ele{
     font-size: 2em;
     font-weight: 600;
     text-decoration: none;
     color: black ;
     position: absolute;
-    top:2075px;
-    left: 90px; 
+    top: 1970px;
+    left: 80px; 
 }
+
+#ycircle2{
+    max-width: 50vw;
+    position: absolute;
+    top: 2090px;
+    left: 213px; 
+}
+
 #oth{
     font-size: 2em;
     font-weight: 600;
     text-decoration: none;
     color: black ;
     position: absolute;
-    top:2308px;
-    left: 290px; 
+    top:2200px;
+    left: 280px; 
 }
 #dad{
     width: 90%;
     position: absolute;
-    top: 3040px;
+    top: 2850px;
     left: 25px;
 }
 #sec2head{
     font-size: 5em;
     color:#EBE5C0;
     position: absolute;
-    top: 3480px;
-    left: 60px;
+    top: 3280px;
+    left: 42px;
 }
+
 #sec2p{
-  color:#EBE5C0; 
-  width: 400px;
-  letter-spacing: .1em;
-  line-height: 1.5em; 
-}
-#sec2p{
+    color:#EBE5C0; 
+    width: 400px;
+    letter-spacing: .1em;
+    line-height: 1.5em; 
     position: absolute;
-    top: 3640px;
-    left: 65px;
+    top: 3450px;
+    left: 42px;
 }
 #sec2p2{
+    color:#EBE5C0; 
+    width: 400px;
+    letter-spacing: .1em;
+    line-height: 1.5em; 
     position: absolute;
-    top: 3890px;
-    left: 65px;
+    top: 3710px;
+    left: 42px;
 }
 
 /* iroke & elegwa page */
