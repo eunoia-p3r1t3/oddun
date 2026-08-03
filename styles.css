@@ -239,7 +239,7 @@ nav ul {
 }
 
                                 /* iroke & elegwa page */
-#innermain{
+#innermaind{
     height: 2600px;
 }
 #innerh1{
@@ -357,7 +357,7 @@ nav ul {
 }
 
                                 /* batones & others */
-#innermain2{
+#innermaind{
     color: #D2C3A7;
     height:2630px;
 }
@@ -532,9 +532,15 @@ article{
 
 
 @media only screen and (min-width: 600px) {
+    main{
+        height: 5250px;
+    }
+    #hamburger{
+        width: 130px;
+    }
     nav {
-        top: 40px;
-        right: 20px;
+        top: 60px;
+        right: 70px;
         width: 150px;
         text-align: right;
         z-index: 1;
@@ -543,7 +549,7 @@ article{
         position: absolute;
         list-style-type: none;
         max-width: 100px;
-        left:25px;
+        left:65px;
         place-items: center;
         margin: 0;
         padding: 0;
@@ -553,55 +559,61 @@ article{
     }
     #paraback{
         top: 1380px;
-        left: 120px;
+        left: 200px;
     }
     #intro{
-        font-size: 1.4em;
-        max-width: 400px;
-        top: 1450px;
-        left: 190px;
+        font-size: 1.2em;
+        max-width: 340px;
+        top: 1405px;
+        left: 250px;
     }
     #gcircle1{
-        top: 1740px;
+        top: 1700px;
         left: 40px; 
     }
     #iro{
         font-size: 3em;
-        top: 1875px;
+        top: 1830px;
         left: 120px;   
     }
 
     #ycircle1{
-        top: 2020px;
+        top: 1960px;
         left: 270px; 
     }
 
     #bas{
         font-size: 3em;
-        top: 2160px;
+        top: 2105px;
         left: 325px; 
     }
 
     #gcircle2{
-        top: 2300px;
+        top: 2220px;
         left: 40px; 
     }
 
     #ele{
         font-size: 3em;
-        top: 2435px;
+        top: 2350px;
         left: 100px; 
     }
 
     #ycircle2{
-        top: 2590px;
+        top: 2480px;
         left: 270px; 
     }
 
     #oth{
         font-size: 3em;
-        top:2725px;
+        top:2615px;
         left: 345px; 
+    }
+    #para2{
+        max-width: 450px;
+        font-size: 1.5em;
+        top: 2930px;
+        left: 110px;
     }
     #brownsec2{
         position: absolute;
@@ -637,8 +649,164 @@ article{
         top: 4600px;
         left: 80px;
     }
+                            /* irokes & elegwas */
+    #innermaind{
+        height: 3400px;
+    }
+    .p1{
+        padding: 10px;
+        font-size: 6em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #442D1C;
+    }
+    .p2{
+        padding: 10px;
+        font-size: 6em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #EBE5C0;  
+    }
+    #item1{
+        top: 340px; 
+        left: 360px;
+    }
+    #price1{
+        max-width: 600px;
+        rotate: 10deg;
+        bottom: 2580px;
+        left: 95px;
+        animation: border 1s ease-in-out;
+    }
+    #price1:hover{
+        border:10px solid #442D1C;
+    }
+
+    #item2{
+        width: 37vw;
+        position: absolute;
+        top: 940px; 
+        left: 15px
+    }
+    #price2{
+        max-width: 600px;
+        rotate: -10deg;
+        bottom: 1999px;
+        left: 260px;
+        animation: border 1s ease-in-out;
+    }
+    #price2:hover{
+        border:10px solid #E6C873;
+    }
+
+    #item3{
+        width: 37vw;
+        position: absolute;
+        top: 1560px; 
+        left: 360px;
+    }
+    #price3{
+        max-width: 600px;
+        rotate: 10deg;
+        bottom: 1380px;
+        left: 95px;
+        animation: border 1s ease-in-out;
+    }
+    #price3:hover{
+        border:10px solid #442D1C;
+    }
+
+    #item4{
+        width: 37vw;
+        position: absolute;
+        top: 2170px; 
+        left: 15px
+    }
+    #price4{
+        max-width: 250px;
+        rotate: -10deg;
+        bottom: 765px;
+        left: 260px;
+        animation: border 1s ease-in-out;
+    }
+    #price4:hover{
+        border:10px solid #92A15B;
+    }
+
+                                    /* batones & others */
+    #innermaind{
+        height: 3400px;
+    }
+    #innerh2{
+        position: absolute;
+        top: 80px;
+        left: 30px;
+        z-index: 0;
+    }
+    .p12{
+        padding: 10px;
+        font-size: 6em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #442D1C;
+    }
+    .p22{
+        padding: 10px;
+        font-size: 6em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #EBE5C0;  
+    }
+    #price12{
+        max-width: 600px;
+        rotate: 10deg;
+        bottom: 2470px;
+        left: 95px;
+        animation: border 1s ease-in-out;
+    }
+    #price12:hover{
+        border:10px solid #442D1C;
+    }
+
+    #price22{
+        max-width: 600px;
+        rotate: -10deg;
+        bottom: 1870px;
+        left: 260px;
+        animation: border 1s ease-in-out;
+    }
+    #price22:hover{
+        border:10px solid #92A15B;
+    }
+
+    #price32{
+        max-width: 600px;
+        rotate: 10deg;
+        bottom: 1250px;
+        left: 95px;
+        animation: border 1s ease-in-out;
+    }
+    #price32:hover{
+        border:10px solid #442D1C;
+    }
+
+    #price42{
+        max-width: 250px;
+        rotate: -10deg;
+        bottom: 640px;
+        left: 260px;
+        animation: border 1s ease-in-out;
+    }
+    #price42:hover{
+        border:10px solid #E6C873;
+    }
                              /* contact page */
-                             
+    
+   #circleform{
+        position: absolute;
+        top:90px;
+        left: 60px;
+   }                          
 
 }
 @media only screen and (min-width: 1200px) {
