@@ -841,15 +841,16 @@ article{
         top: 2890px;
         border-radius:0 0 20px 20px;
     }
-    /* iroke, elegwas and contact pages */
-    
+    /* iroke, elegwas*/
+    #innermaind{
+        height:3500px;
+    }
     #innerh1{
         font-size: 8em;
         color: #92A15B;
         position: absolute;
         top: 80px;
         left: 30px;
-
     }
     #innerhead{
         position: absolute;
@@ -871,6 +872,179 @@ article{
     #innersec1{
         position: absolute;
         top: 400px;
+    }
+    #isectop{
+        width: 1100px;
+        position: absolute;
+        top: 480px;
+        left: 0px;
+    }
+    #isectop2{
+        width: 1100px;
+        rotate: 180deg;
+        position: absolute;
+        top: 1220px;
+        left: 100px;
+    }
+    #isectop3{
+        width: 1100px;
+        position: absolute;
+        top: 1980px;
+        left: 0px;
+    }
+    #isectop4{
+        width: 1100px;
+        rotate: 180deg;
+        position: absolute;
+        top: 2750px;
+        left: 100px;
+    }
+    #binsec{
+        position: relative;
+        z-index: -3;
+    }
+    #gsecinner{
+       width: 450px; 
+       position: absolute;
+       top:130px;
+       left: 80px;
+       z-index: 1;
+    }
+    #ysecinner{
+       width: 450px; 
+       position: absolute;
+       top:130px;
+       left: 80px;
+       z-index: 0;
+    }
+    #item1d{
+        width: 200px;
+        position: absolute;
+        top: 190px;
+        left: 210px;
+        z-index: 2;
+    }
+    #price1desk{
+        background-color: #EBE5C0;
+        border:15px solid #E6C873;
+        border-radius:70px;
+        padding: 40px 20px;
+        font-size: 4.5em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #442D1C;
+        rotate: -15deg;
+        position: absolute;
+        top: 260px;
+        left: 600px;
+    }
+    #price2desk{
+        background-color: #92A15B;
+        border:15px solid #D2C3A7;
+        border-radius:70px;
+        padding: 40px 20px;
+        font-size: 4.5em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #442D1C;
+        rotate: 190deg;
+        position: absolute;
+        top: 300px;
+        left: 600px;
+    }
+      #price3desk{
+        background-color: #EBE5C0;
+        border:15px solid #E6C873;
+        border-radius:70px;
+        padding: 40px 20px;
+        font-size: 4.5em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #92A15B;
+        rotate: -15deg;
+        position: absolute;
+        top: 260px;
+        left: 600px;
+    }
+    #price4desk{
+        background-color: #92A15B;
+        border:15px solid #E6C873;
+        border-radius:70px;
+        padding: 40px 20px;
+        font-size: 4.5em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #442D1C;
+        rotate: 190deg;
+        position: absolute;
+        top: 300px;
+        left: 600px;
+    }
+        #price12desk{
+        background-color: #EBE5C0;
+        border:15px solid #92A15B;
+        border-radius:70px;
+        padding: 40px 20px;
+        font-size: 4.5em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #442D1C;
+        rotate: -15deg;
+        position: absolute;
+        top: 260px;
+        left: 600px;
+    }
+    #price22desk{
+        background-color: #E6C873;
+        border:15px solid #EBE5C0;
+        border-radius:70px;
+        padding: 40px 20px;
+        font-size: 4.5em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #442D1C;
+        rotate: 190deg;
+        position: absolute;
+        top: 300px;
+        left: 600px;
+    }
+      #price32desk{
+         background-color: #E6C873;
+        border:15px solid #92A15B;
+    
+        border-radius:70px;
+        padding: 40px 20px;
+        font-size: 4.5em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #442D1C;
+        rotate: -15deg;
+        position: absolute;
+        top: 260px;
+        left: 600px;
+    }
+    #price42desk{
+        background-color: #92A15B;
+        border:15px solid #D2C3A7;
+        border-radius:70px;
+        padding: 40px 20px;
+        font-size: 4.5em;
+        font-weight: 700;
+        margin:auto 5px; 
+        color: #442D1C;
+        rotate: 190deg;
+        position: absolute;
+        top: 300px;
+        left: 600px;
+    }
+
+    #item2d{
+        width: 200px;
+        position: absolute;
+        rotate: 180deg;
+        top: 180px;
+        left: 210px;
+        z-index: 2;
     }
 
     .p1{
